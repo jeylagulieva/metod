@@ -1,0 +1,15 @@
+C:\Users\jaygu\Desktop\metod\metod_task\metod_task\bin\Debug\net10.0\metod_task.exe
+C:\Users\jaygu\Desktop\metod\metod_task\metod_task\bin\Debug\net10.0\metod_task.deps.json
+C:\Users\jaygu\Desktop\metod\metod_task\metod_task\bin\Debug\net10.0\metod_task.runtimeconfig.json
+C:\Users\jaygu\Desktop\metod\metod_task\metod_task\bin\Debug\net10.0\metod_task.dll
+C:\Users\jaygu\Desktop\metod\metod_task\metod_task\bin\Debug\net10.0\metod_task.pdb
+C:\Users\jaygu\Desktop\metod\metod_task\metod_task\obj\Debug\net10.0\metod_task.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jaygu\Desktop\metod\metod_task\metod_task\obj\Debug\net10.0\metod_task.AssemblyInfoInputs.cache
+C:\Users\jaygu\Desktop\metod\metod_task\metod_task\obj\Debug\net10.0\metod_task.AssemblyInfo.cs
+C:\Users\jaygu\Desktop\metod\metod_task\metod_task\obj\Debug\net10.0\metod_task.csproj.CoreCompileInputs.cache
+C:\Users\jaygu\Desktop\metod\metod_task\metod_task\obj\Debug\net10.0\metod_task.dll
+C:\Users\jaygu\Desktop\metod\metod_task\metod_task\obj\Debug\net10.0\refint\metod_task.dll
+C:\Users\jaygu\Desktop\metod\metod_task\metod_task\obj\Debug\net10.0\metod_task.pdb
+C:\Users\jaygu\Desktop\metod\metod_task\metod_task\obj\Debug\net10.0\metod_task.genruntimeconfig.cache
+C:\Users\jaygu\Desktop\metod\metod_task\metod_task\obj\Debug\net10.0\ref\metod_task.dll
+C:\Users\jaygu\Desktop\metod\metod_task\metod_task\obj\Debug\net10.0\metod_task.csproj.Up2Date
